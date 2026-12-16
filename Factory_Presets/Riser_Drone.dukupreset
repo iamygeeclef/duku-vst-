@@ -1,0 +1,21 @@
+DUKU1
+name=Riser Drone
+category=Cinematic
+A.source=0
+A.wave=5
+A.wtpos=0.9
+A.unison=7
+A.detune=40
+A.cutoff=300
+A.fenv=4
+A.fatt=6
+A.fsus=1
+A.noise=0.08
+A.att=2
+A.rel=3
+A.dec=1
+A.sus=0.85
+A.on=1
+flanger=0.4
+rmix=0.4
+rsize=0.9

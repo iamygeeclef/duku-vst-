@@ -1,0 +1,16 @@
+DUKU1
+name=Synth Strings
+category=Strings and Choir
+A.source=0
+A.wave=1
+A.unison=6
+A.detune=18
+A.cutoff=5000
+A.att=0.25
+A.rel=1
+A.dec=1
+A.sus=0.85
+A.on=1
+chorus=0.5
+rmix=0.3
+rsize=0.7

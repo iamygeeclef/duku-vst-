@@ -1,0 +1,18 @@
+DUKU1
+name=Alien Radio
+category=Experimental
+A.source=0
+A.wave=5
+A.wtpos=0.9
+A.lfopitch=1.5
+A.lforate=11
+A.lfoshape=2
+A.ftype=2
+A.cutoff=1200
+A.reso=0.7
+A.sus=1
+A.on=1
+flanger=0.6
+dmix=0.3
+rmix=0.3
+rsize=0.7

@@ -1,0 +1,21 @@
+DUKU1
+name=Piano and Choir
+category=Gospel
+A.source=1
+A.sound=0
+A.att=0.002
+A.dec=0.5
+A.sus=1
+A.rel=0.35
+A.on=1
+B.source=1
+B.sound=5
+B.att=0.5
+B.dec=1
+B.sus=0.85
+B.rel=1.4
+B.loop=1
+B.vol=0.4
+B.on=1
+rmix=0.3
+rsize=0.8

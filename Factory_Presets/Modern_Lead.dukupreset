@@ -1,0 +1,17 @@
+DUKU1
+name=Modern Lead
+category=Synths
+A.source=0
+A.wave=1
+A.unison=7
+A.detune=22
+A.cutoff=9000
+A.reso=0.25
+A.glide=0.06
+A.lfopitch=0.1
+A.sus=0.8
+A.rel=0.2
+A.on=1
+dmix=0.2
+rmix=0.2
+rsize=0.7

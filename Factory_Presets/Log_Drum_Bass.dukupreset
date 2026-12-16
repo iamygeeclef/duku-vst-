@@ -1,0 +1,17 @@
+DUKU1
+name=Log Drum Bass
+category=Synths
+A.source=0
+A.wave=0
+A.penv=14
+A.ptime=0.035
+A.octave=-1
+A.drive=0.45
+A.osc2=0.25
+A.wave2=3
+A.att=0.002
+A.dec=1.1
+A.sus=0
+A.rel=1.1
+A.on=1
+rmix=0.03

@@ -1,0 +1,13 @@
+DUKU1
+name=African Percussion
+category=African-Inspired
+A.source=1
+A.sound=9
+A.att=0.002
+A.dec=0.5
+A.sus=1
+A.rel=0.8
+A.velsens=0.9
+A.on=1
+rmix=0.1
+rsize=0.4

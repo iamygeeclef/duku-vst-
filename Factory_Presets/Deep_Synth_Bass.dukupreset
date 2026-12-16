@@ -1,0 +1,19 @@
+DUKU1
+name=Deep Synth Bass
+category=Synths
+A.source=0
+A.wave=1
+A.octave=-1
+A.sub=0.6
+A.cutoff=350
+A.reso=0.3
+A.fenv=2.5
+A.fdec=0.25
+A.sus=0.8
+A.rel=0.12
+A.velsens=0.4
+A.drive=0.25
+A.on=1
+compthr=-12
+compratio=3
+rmix=0

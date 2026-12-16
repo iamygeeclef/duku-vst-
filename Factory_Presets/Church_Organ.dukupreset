@@ -1,0 +1,27 @@
+DUKU1
+name=Church Organ
+category=Gospel
+A.source=0
+A.wave=5
+A.wtpos=0.667
+A.att=0.01
+A.rel=0.12
+A.sus=1
+A.lfopitch=0.08
+A.lforate=6.2
+A.velsens=0
+A.on=1
+B.source=0
+B.wave=5
+B.wtpos=0.667
+B.att=0.01
+B.rel=0.12
+B.sus=1
+B.lfopitch=0.08
+B.lforate=6.2
+B.velsens=0
+B.octave=-1
+B.vol=0.5
+B.on=1
+rmix=0.35
+rsize=0.85

@@ -1,0 +1,14 @@
+DUKU1
+name=Talking Drum Deep
+category=African-Inspired
+A.source=1
+A.sound=7
+A.att=0.002
+A.dec=0.5
+A.sus=1
+A.rel=0.6
+A.octave=-1
+A.drive=0.15
+A.on=1
+rmix=0.15
+rsize=0.5

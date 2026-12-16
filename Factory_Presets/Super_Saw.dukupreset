@@ -1,0 +1,23 @@
+DUKU1
+name=Super Saw
+category=Synths
+A.source=0
+A.wave=1
+A.unison=7
+A.detune=30
+A.cutoff=12000
+A.reso=0.25
+A.glide=0
+A.lfopitch=0.1
+A.sus=0.8
+A.rel=0.6
+A.att=0.02
+A.on=1
+B.source=0
+B.wave=1
+B.octave=-1
+B.unison=3
+B.vol=0.4
+B.on=1
+rmix=0.25
+rsize=0.7

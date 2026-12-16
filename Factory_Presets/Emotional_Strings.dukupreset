@@ -1,0 +1,24 @@
+DUKU1
+name=Emotional Strings
+category=Cinematic
+A.source=1
+A.sound=6
+A.att=0.45
+A.dec=1
+A.sus=0.85
+A.rel=1.2
+A.loop=1
+A.on=1
+B.source=1
+B.sound=6
+B.att=0.45
+B.dec=1
+B.sus=0.85
+B.rel=1.2
+B.loop=1
+B.octave=-1
+B.vol=0.45
+B.on=1
+eqlow=2
+rmix=0.35
+rsize=0.85

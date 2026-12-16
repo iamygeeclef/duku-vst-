@@ -1,0 +1,12 @@
+DUKU1
+name=Grand Piano
+category=Pianos
+A.source=1
+A.sound=0
+A.att=0.002
+A.dec=0.5
+A.sus=1
+A.rel=0.35
+A.on=1
+rmix=0.15
+rsize=0.55

@@ -1,0 +1,25 @@
+DUKU1
+name=Gospel Piano
+category=Pianos
+A.source=1
+A.sound=0
+A.att=0.002
+A.dec=0.5
+A.sus=1
+A.rel=0.35
+A.lchorus=0.15
+A.on=1
+B.source=1
+B.sound=1
+B.att=0.002
+B.dec=0.5
+B.sus=1
+B.rel=0.35
+B.vol=0.35
+B.on=1
+eqlow=2
+eqhigh=3
+compthr=-16
+compratio=3
+rmix=0.18
+rsize=0.6

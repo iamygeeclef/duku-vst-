@@ -1,0 +1,21 @@
+DUKU1
+name=Future Pluck
+category=Synths
+A.source=0
+A.wave=2
+A.unison=3
+A.detune=11
+A.cutoff=700
+A.fenv=3.5
+A.fdec=0.2
+A.att=0.002
+A.dec=0.5
+A.sus=0
+A.rel=0.5
+A.reso=0.4
+A.on=1
+dmix=0.25
+dtime=0.28
+dfb=0.4
+rmix=0.22
+rsize=0.7

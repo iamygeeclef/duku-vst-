@@ -1,0 +1,20 @@
+DUKU1
+name=Highlife Guitar Texture
+category=African-Inspired
+A.source=0
+A.wave=2
+A.cutoff=1600
+A.fenv=2
+A.fdec=0.12
+A.reso=0.2
+A.lchorus=0.55
+A.att=0.002
+A.dec=0.7
+A.sus=0
+A.rel=0.7
+A.on=1
+dtime=0.23
+dfb=0.3
+dmix=0.2
+rmix=0.16
+rsize=0.5

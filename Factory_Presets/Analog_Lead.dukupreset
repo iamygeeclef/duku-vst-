@@ -1,0 +1,20 @@
+DUKU1
+name=Analog Lead
+category=Synths
+A.source=0
+A.wave=1
+A.unison=2
+A.detune=9
+A.cutoff=4500
+A.reso=0.25
+A.glide=0.06
+A.lfopitch=0.1
+A.sus=0.8
+A.rel=0.2
+A.wave2=2
+A.osc2=0.6
+A.osc2semi=-12
+A.on=1
+sat=0.3
+dmix=0.18
+dtime=0.33

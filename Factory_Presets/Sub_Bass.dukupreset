@@ -1,0 +1,15 @@
+DUKU1
+name=Sub Bass
+category=Synths
+A.source=0
+A.wave=0
+A.octave=-1
+A.osc2=0.15
+A.wave2=3
+A.sus=1
+A.rel=0.1
+A.velsens=0.3
+A.glide=0.04
+A.on=1
+sat=0.2
+rmix=0

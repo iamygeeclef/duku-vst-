@@ -1,0 +1,13 @@
+DUKU1
+name=Electric Piano
+category=Pianos
+A.source=1
+A.sound=1
+A.att=0.002
+A.dec=0.5
+A.sus=1
+A.rel=0.35
+A.lchorus=0.4
+A.on=1
+rmix=0.14
+rsize=0.5

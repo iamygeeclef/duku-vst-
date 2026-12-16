@@ -1,0 +1,27 @@
+DUKU1
+name=Epic Texture
+category=Cinematic
+A.source=1
+A.sound=6
+A.att=0.45
+A.dec=1
+A.sus=0.85
+A.rel=1.2
+A.loop=1
+A.drive=0.2
+A.on=1
+B.source=0
+B.wave=1
+B.octave=-1
+B.unison=7
+B.detune=28
+B.cutoff=3500
+B.att=0.3
+B.rel=2
+B.dec=1
+B.sus=0.85
+B.on=1
+compthr=-14
+compratio=4
+rmix=0.45
+rsize=0.9

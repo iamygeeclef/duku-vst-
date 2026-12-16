@@ -1,0 +1,25 @@
+DUKU1
+name=Choir Texture
+category=Gospel
+A.source=1
+A.sound=5
+A.att=0.5
+A.dec=1
+A.sus=0.85
+A.rel=1.4
+A.loop=1
+A.on=1
+B.source=1
+B.sound=5
+B.att=0.5
+B.dec=1
+B.sus=0.85
+B.rel=1.4
+B.loop=1
+B.octave=-1
+B.vol=0.45
+B.pan=-0.2
+B.on=1
+chorus=0.3
+rmix=0.4
+rsize=0.85

@@ -1,0 +1,18 @@
+DUKU1
+name=Wind Spirit
+category=Experimental
+A.source=0
+A.wave=4
+A.ftype=2
+A.cutoff=900
+A.reso=0.9
+A.lfocut=2
+A.lforate=0.18
+A.att=1.5
+A.rel=3
+A.dec=1
+A.sus=0.85
+A.on=1
+dmix=0.3
+rmix=0.5
+rsize=0.95

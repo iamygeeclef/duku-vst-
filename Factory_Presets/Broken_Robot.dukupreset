@@ -1,0 +1,16 @@
+DUKU1
+name=Broken Robot
+category=Experimental
+A.source=0
+A.wave=2
+A.osc2=0.8
+A.wave2=2
+A.osc2semi=7
+A.lfoamp=1
+A.lfoshape=2
+A.lforate=9
+A.sus=1
+A.on=1
+dist=0.35
+phaser=0.5
+master=0.55

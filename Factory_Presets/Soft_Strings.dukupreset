@@ -1,0 +1,14 @@
+DUKU1
+name=Soft Strings
+category=Strings and Choir
+A.source=1
+A.sound=6
+A.att=0.8
+A.dec=1
+A.sus=0.85
+A.rel=1.2
+A.loop=1
+A.cutoff=2500
+A.on=1
+rmix=0.3
+rsize=0.8

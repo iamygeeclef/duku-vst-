@@ -1,0 +1,24 @@
+DUKU1
+name=Gospel Keys
+category=Gospel
+A.source=1
+A.sound=1
+A.att=0.002
+A.dec=0.5
+A.sus=1
+A.rel=0.35
+A.drive=0.12
+A.lchorus=0.3
+A.on=1
+B.source=1
+B.sound=0
+B.att=0.002
+B.dec=0.5
+B.sus=1
+B.rel=0.35
+B.vol=0.45
+B.on=1
+compthr=-15
+compratio=3
+rmix=0.18
+rsize=0.6

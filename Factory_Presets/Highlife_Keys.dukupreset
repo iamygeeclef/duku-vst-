@@ -1,0 +1,23 @@
+DUKU1
+name=Highlife Keys
+category=African-Inspired
+A.source=1
+A.sound=1
+A.att=0.002
+A.dec=0.5
+A.sus=1
+A.rel=0.35
+A.lchorus=0.5
+A.on=1
+B.source=1
+B.sound=3
+B.att=0.002
+B.dec=0.5
+B.sus=1
+B.rel=0.35
+B.vol=0.35
+B.octave=1
+B.on=1
+dmix=0.12
+rmix=0.18
+rsize=0.7

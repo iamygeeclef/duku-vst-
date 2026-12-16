@@ -1,0 +1,13 @@
+DUKU1
+name=Pizzicato
+category=Strings and Choir
+A.source=1
+A.sound=6
+A.att=0.002
+A.dec=0.25
+A.sus=0
+A.rel=0.25
+A.loop=1
+A.on=1
+rmix=0.25
+rsize=0.7

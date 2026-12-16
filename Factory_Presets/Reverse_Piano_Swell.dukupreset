@@ -1,0 +1,14 @@
+DUKU1
+name=Reverse Piano Swell
+category=Cinematic
+A.source=1
+A.sound=0
+A.att=0.002
+A.dec=0.5
+A.sus=1
+A.rel=0.3
+A.reverse=1
+A.end=0.55
+A.on=1
+rmix=0.45
+rsize=0.88

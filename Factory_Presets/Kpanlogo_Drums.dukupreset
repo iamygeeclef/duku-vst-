@@ -1,0 +1,13 @@
+DUKU1
+name=Kpanlogo Drums
+category=African-Inspired
+A.source=1
+A.sound=8
+A.att=0.002
+A.dec=0.5
+A.sus=1
+A.rel=0.6
+A.velsens=0.9
+A.on=1
+rmix=0.1
+rsize=0.4

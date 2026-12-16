@@ -1,0 +1,13 @@
+DUKU1
+name=Square Retro
+category=Synths
+A.source=0
+A.wave=2
+A.sus=0.7
+A.rel=0.15
+A.cutoff=6000
+A.lfopitch=0.18
+A.lforate=5.5
+A.on=1
+dmix=0.2
+dtime=0.25

@@ -1,0 +1,15 @@
+DUKU1
+name=Music Box
+category=Bells and Mallets
+A.source=1
+A.sound=2
+A.att=0.002
+A.dec=0.5
+A.sus=1
+A.rel=1
+A.octave=1
+A.end=0.5
+A.on=1
+dmix=0.15
+rmix=0.25
+rsize=0.7

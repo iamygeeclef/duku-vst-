@@ -1,0 +1,25 @@
+DUKU1
+name=Praise Organ
+category=Gospel
+A.source=0
+A.wave=5
+A.wtpos=0.667
+A.att=0.01
+A.rel=0.12
+A.sus=1
+A.lfopitch=0.14
+A.lforate=6.8
+A.velsens=0
+A.drive=0.3
+A.lchorus=0.5
+A.on=1
+B.source=0
+B.wave=0
+B.att=0.002
+B.dec=0.12
+B.sus=0
+B.octave=2
+B.vol=0.3
+B.on=1
+rmix=0.18
+rsize=0.5

@@ -1,0 +1,14 @@
+DUKU1
+name=Soft Grand
+category=Pianos
+A.source=1
+A.sound=0
+A.att=0.008
+A.dec=0.5
+A.sus=1
+A.rel=0.6
+A.cutoff=2600
+A.velsens=0.5
+A.on=1
+rmix=0.22
+rsize=0.7

@@ -1,0 +1,27 @@
+DUKU1
+name=Angel Voices
+category=Strings and Choir
+A.source=1
+A.sound=5
+A.att=1
+A.dec=1
+A.sus=0.85
+A.rel=1.4
+A.loop=1
+A.octave=1
+A.on=1
+B.source=0
+B.wave=5
+B.wtpos=0.1
+B.unison=3
+B.detune=9
+B.lfocut=0.4
+B.lforate=0.25
+B.att=1.3
+B.rel=3
+B.dec=1
+B.sus=0.85
+B.vol=0.3
+B.on=1
+rmix=0.5
+rsize=0.92

@@ -1,0 +1,17 @@
+DUKU1
+name=Vibes
+category=Bells and Mallets
+A.source=0
+A.wave=0
+A.lfoamp=0.45
+A.lforate=5
+A.osc2=0.12
+A.wave2=0
+A.osc2semi=24
+A.att=0.002
+A.dec=2.5
+A.sus=0
+A.rel=2.5
+A.on=1
+rmix=0.28
+rsize=0.7
